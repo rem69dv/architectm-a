@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARCHITECT M&A｜M&Aを、設計せよ。</title>
+  <meta name="description" content="ARCHITECT M&Aは、仲介を補完して“買う/売るの意思決定〜専門家連携〜進行管理〜PMIまで”を片側で支援。成功報酬ではなく機能単価で、M&A後の経営成功まで伴走します。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Scroll progress bar -->
+  <div class="progress" aria-hidden="true">
+    <div class="progress__bar" id="progressBar"></div>
+  </div>
+
+  <!-- Sticky Nav -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <div class="nav__brand">
+        <span class="nav__mark">ARCHITECT</span><span class="nav__mark2"> M&A</span>
+      </div>
+
+      <nav class="nav__links" aria-label="ページ内ナビゲーション">
+        <a href="#s2">何が起きがちか</a>
+        <a href="#s4">何をするか</a>
+        <a href="#s6">機能</a>
+        <a href="#s8">比較</a>
+        <a href="#contact" class="nav__cta">相談する</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+    </div>
+
+    <div class="nav__drawer" id="navDrawer" aria-hidden="true">
+      <a href="#s2">何が起きがちか</a>
+      <a href="#s4">何をするか</a>
+      <a href="#s6">機能</a>
+      <a href="#s8">比較</a>
+      <a href="#contact" class="nav__cta">相談する</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Slide 1: Hero -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__kicker">経営者のための、意思決定特化型M&Aコンサルティング</div>
+
+          <h1 class="hero__title">
+            M&Aを、設計せよ。<br />
+            <span class="hero__brand">ARCHITECT M&A</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            仲介を「置き換える」のではなく、<br />
+            <strong>仲介だけでは埋まりにくい領域</strong>（戦略・判断・専門家連携・進行管理・PMI）を、片側で請け負います。
+          </p>
+
+          <div class="hero__meta">
+            <span class="chip">年商5億〜100億円 オーナー経営者向け</span>
+            <span class="chip">成功報酬なし</span>
+            <span class="chip">モジュール型</span>
+            <span class="chip">必要な機能だけ選択</span>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">意思決定の整理から相談する</a>
+            <a class="btn btn--ghost" href="#s4">「何をするか」を見る</a>
+          </div>
+
+          <p class="hero__note">
+            ※広告・LP利用時には法規制（景表法／金商法／業法表現）に応じて文言調整が必要となる場合があります。
+          </p>
+        </div>
+
+        <div class="hero__aside">
+          <div class="heroCard">
+            <div class="heroCard__top">
+              <div class="heroCard__label">結局なにしてくれる？（要約）</div>
+              <div class="heroCard__title">「買う/売る」を決める材料を作り、専門家と一緒に前へ進める。</div>
+            </div>
+
+            <div class="heroCard__list">
+              <div class="kv">
+                <div class="kv__k">やること</div>
+                <div class="kv__v">目的/条件/相手/リスクの整理、比較表作成、進行管理、PMI設計</div>
+              </div>
+              <div class="kv">
+                <div class="kv__k">体制</div>
+                <div class="kv__v">片側支援（完全味方）＋専門家複数名＋PMO</div>
+              </div>
+              <div class="kv">
+                <div class="kv__k">ゴール</div>
+                <div class="kv__v">M&A後の経営の成功（PMI・価値創出まで）</div>
+              </div>
+            </div>
+
+            <div class="heroCard__foot">
+              <a href="#s8" class="textLink">仲介との比較を見る →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="section" id="s2">
+      <div class="container">
+        <div class="section__head">
+          <h2>多くのM&Aは、こうして進みます。</h2>
+          <p class="muted">ここで“足りなくなりがち”な部分を、ARCHITECT M&Aが補完します。</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 class="card__title">典型的な進み方</h3>
+            <ul class="bullets">
+              <li>案件は仲介会社が持ってくる</li>
+              <li>比較軸は仲介会社が決める</li>
+              <li>スケジュールは仲介都合で動く</li>
+              <li>ゴールは「成立」</li>
+            </ul>
+          </div>
+
+          <div class="card card--quote">
+            <p class="quote">
+              経営者は、判断しているつもりでも、<br />
+              実際には<span class="hl">“与えられた選択肢から選ばされている”</span>ケースが大半です。
+            </p>
+            <div class="quote__foot">— だから「材料」と「比較軸」を、経営者側に取り戻す</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="section section--dark" id="s3">
+      <div class="container">
+        <div class="section__head">
+          <h2>成功報酬モデルの構造的限界</h2>
+          <p class="muted muted--dark">誰かを批判したいのではなく、役割分担の話です。</p>
+        </div>
+
+        <div class="grid3">
+          <div class="miniCard">
+            <div class="miniCard__title">成立がゴールになりやすい</div>
+            <div class="miniCard__desc">「成立」は重要。ただし経営者は“成立後の成功”まで見たい。</div>
+          </div>
+          <div class="miniCard">
+            <div class="miniCard__title">判断材料が薄くなりやすい</div>
+            <div class="miniCard__desc">比較軸・条件レンジ・撤退基準が曖昧になりやすい。</div>
+          </div>
+          <div class="miniCard">
+            <div class="miniCard__title">比較ロジックが共有されにくい</div>
+            <div class="miniCard__desc">経営会議で説明できる“根拠の形”が不足しがち。</div>
+          </div>
+          <div class="miniCard">
+            <div class="miniCard__title">専門家連携が点になりやすい</div>
+            <div class="miniCard__desc">法務/税務/労務/財務が“別々”に動くと判断が遅れる。</div>
+          </div>
+          <div class="miniCard">
+            <div class="miniCard__title">PMIの設計が後回しになりやすい</div>
+            <div class="miniCard__desc">成立後に慌てると、価値創出が遅れやすい。</div>
+          </div>
+
+          <div class="miniCard miniCard--wide">
+            <div class="miniCard__title">結論</div>
+            <div class="miniCard__desc">
+              これは、誰かの能力や善意の問題ではありません。<br />
+              <span class="hl2">“役割の守備範囲”が違う</span>という話です。<br />
+              ARCHITECT M&Aは、その隙間を埋めます。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="section" id="s4">
+      <div class="container">
+        <div class="section__head">
+          <h2>M&Aは、交渉ではなく設計です。</h2>
+          <p class="muted">「結局なにしてくれるの？」に、先に答えます。</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 class="card__title">あなたが手に入れるもの（成果物）</h3>
+            <ul class="bullets">
+              <li><strong>M&A目的・方針の整理シート</strong>（なぜやるか／やらないか）</li>
+              <li><strong>ターゲット定義</strong>（理想像・除外条件・優先順位）</li>
+              <li><strong>条件レンジ</strong>（価格・スキーム・リスク許容）</li>
+              <li><strong>比較表</strong>（候補ごとのメリット/デメリット/論点）</li>
+              <li><strong>意思決定メモ</strong>（経営会議で説明できる形）</li>
+              <li><strong>PMIの初期設計</strong>（最初の100日で何をするか）</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="card__title">あなたが楽になること（実務）</h3>
+            <ul class="bullets">
+              <li><strong>専門家（法務/税務/労務/財務）を束ねて進行</strong></li>
+              <li><strong>スケジュールと論点を管理</strong>（PMOとして交通整理）</li>
+              <li>仲介会社がいる場合は<strong>仲介と連携して前へ進める</strong></li>
+              <li>「買う/売る/見送る/待つ」を<strong>合理的に比較</strong></li>
+            </ul>
+
+            <div class="callout">
+              <div class="callout__title">要点</div>
+              <div class="callout__desc">
+                取引そのものを代替するのではなく、<strong>経営者側の意思決定と実行を強くする</strong>支援です。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="section section--dark" id="s5">
+      <div class="container">
+        <div class="section__head">
+          <h2>私たちが提供するのは「案件」ではありません。</h2>
+          <p class="muted muted--dark">経営者が“次の一手を打てる状態”になるための、実務に落ちる支援です。</p>
+        </div>
+
+        <div class="pillGrid">
+          <div class="pill">目的・方針の言語化</div>
+          <div class="pill">条件レンジ（価格/スキーム/撤退基準）</div>
+          <div class="pill">候補比較表（判断材料）</div>
+          <div class="pill">専門家連携（論点の統合）</div>
+          <div class="pill">PMO（進行管理）</div>
+          <div class="pill">PMI初期計画（100日プラン）</div>
+        </div>
+
+        <p class="bigStatement">
+          最終ゴールは、<span class="hl2">M&A後の経営の成功</span>です。<br />
+          「成立して終わり」にしません。
+        </p>
+      </div>
+    </section>
+
+    <!-- Diagram -->
+    <section class="section" id="diagram">
+      <div class="container">
+        <div class="section__head">
+          <h2>10の機能が、意思決定と実行に相関する。</h2>
+          <p class="muted">（画像は assets/architect-structure.png を差し替えてください）</p>
+        </div>
+
+        <div class="figure card">
+          <div class="figure__toolbar">
+            <span class="figure__label">STRUCTURE MAP</span>
+            <span class="figure__hint">assets/architect-structure.png</span>
+          </div>
+          <img
+            src="assets/architect-structure.png"
+            alt="ARCHITECT M&A モジュール構造図"
+            class="figure__img"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 6 -->
+    <section class="section" id="s6">
+      <div class="container">
+        <div class="section__head">
+          <h2>M&Aを、10の機能に分解しました。</h2>
+          <p class="muted">必要な機能だけを、自由に組み合わせられます。</p>
+        </div>
+
+        <div class="modules">
+          <div class="module"><div class="module__name">ターゲティング</div><div class="module__desc">相手を定める</div></div>
+          <div class="module"><div class="module__name">ソーシング</div><div class="module__desc">相手を探す</div></div>
+          <div class="module"><div class="module__name">ディール設計</div><div class="module__desc">条件・交渉設計</div></div>
+          <div class="module"><div class="module__name">チェック（査定）</div><div class="module__desc">査定・DDの読み解き</div></div>
+          <div class="module"><div class="module__name">ジャッジメント</div><div class="module__desc">意思決定</div></div>
+          <div class="module"><div class="module__name">マネジメント（PMI）</div><div class="module__desc">統合設計</div></div>
+          <div class="module"><div class="module__name">レクチャー</div><div class="module__desc">内製化教育</div></div>
+          <div class="module"><div class="module__name">バリューアップ</div><div class="module__desc">価値向上設計</div></div>
+          <div class="module"><div class="module__name">コモン相談</div><div class="module__desc">常時相談</div></div>
+          <div class="module"><div class="module__name">コネクト</div><div class="module__desc">仲介連携</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 7 -->
+    <section class="section section--dark" id="s7">
+      <div class="container">
+        <div class="section__head">
+          <h2>こんな経営者に選ばれています</h2>
+          <p class="muted muted--dark">仲介の外側で、実務と判断を強くしたい方へ。</p>
+        </div>
+
+        <div class="checklist">
+          <div class="check">仲介主導のM&Aに違和感がある</div>
+          <div class="check">数字と構造で合理的に判断したい</div>
+          <div class="check">買収を成長戦略として設計したい</div>
+          <div class="check">社内にM&Aの知見を残したい</div>
+          <div class="check">将来的にM&Aを内製化したい</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 8 -->
+    <section class="section" id="s8">
+      <div class="container">
+        <div class="section__head">
+          <h2>支払っているのは「紹介」か「実行」か。</h2>
+          <p class="muted">仲介は“紹介と成立”に強い。ARCHITECTは“片側の実行と成功”に強い。</p>
+        </div>
+
+        <div class="tableWrap card">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>項目</th>
+                <th>従来仲介</th>
+                <th>ARCHITECT M&A</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ゴール</td>
+                <td>成立</td>
+                <td><strong>M&A後の経営成功</strong></td>
+              </tr>
+              <tr>
+                <td>課金</td>
+                <td>成功報酬</td>
+                <td><strong>機能単価（組み合わせ）</strong></td>
+              </tr>
+              <tr>
+                <td>撤退</td>
+                <td>ややしにくい</td>
+                <td><strong>可能（段階的）</strong></td>
+              </tr>
+              <tr>
+                <td>知見</td>
+                <td>残りにくい</td>
+                <td><strong>蓄積（設計書・比較表・判断メモ）</strong></td>
+              </tr>
+              <tr>
+                <td>主導権</td>
+                <td>仲介中心になりやすい</td>
+                <td><strong>経営者側に寄せやすい（片側支援）</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid2 mt16">
+          <div class="card">
+            <h3 class="card__title">価格が“高い/安い”の答え（例）</h3>
+            <p class="muted">
+              取引規模や会社により変動しますが、<strong>比較の目安</strong>として提示します。<br />
+              （※一般的な市場慣行の例。個別案件は別途設計します）
+            </p>
+            <ul class="bullets">
+              <li><strong>1億円以下の取引</strong>の場合：仲介は<strong>最低手数料 1,000万円</strong>が発生しやすい</li>
+              <li>ARCHITECT M&Aなら：<strong>600〜800万円</strong>で片側支援（完全味方）</li>
+              <li>その費用内で：<strong>専門家複数名＋プロジェクト進行（PMO）</strong>まで組める</li>
+            </ul>
+          </div>
+
+          <div class="card card--quote">
+            <p class="quote">
+              “紹介してもらう”だけでなく、<br />
+              <span class="hl">意思決定・専門家連携・進行管理</span>まで一気通貫で持てる。
+            </p>
+            <div class="quote__foot">— 仲介を補完する設計</div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <div class="callout__title">要点</div>
+          <div class="callout__desc">
+            価格の安さではなく、<strong>「M&A後の成功確率」を上げるために必要な実務</strong>を、適正コストで揃える設計です。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 9 -->
+    <section class="section section--dark" id="s9">
+      <div class="container">
+        <div class="section__head">
+          <h2>価格体系｜必要な機能だけ選択</h2>
+          <p class="muted muted--dark">成功報酬なし／モジュール購入／途中撤退可能／価格は事前確定</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card card--dark">
+            <h3 class="card__title">共通プラン定義</h3>
+            <div class="tableWrap">
+              <table class="table table--dark">
+                <thead>
+                  <tr><th>プラン</th><th>位置付け</th><th>価格帯</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>ライト</td><td>思考整理・壁打ち</td><td>10〜50万円</td></tr>
+                  <tr><td>スタンダード</td><td>設計・資料化</td><td>50〜150万円</td></tr>
+                  <tr><td>フル</td><td>実行設計・伴走</td><td>150〜500万円</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="ticks">
+              <div class="tick">✔ 成功報酬なし</div>
+              <div class="tick">✔ 必要な機能だけ購入可能</div>
+              <div class="tick">✔ 途中撤退可能</div>
+              <div class="tick">✔ 価格は事前確定</div>
+            </div>
+          </div>
+
+          <div class="card card--dark">
+            <h3 class="card__title">主要モジュール例</h3>
+            <div class="tableWrap">
+              <table class="table table--dark">
+                <thead>
+                  <tr><th>モジュール</th><th>ライト</th><th>スタンダード</th><th>フル</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>ターゲティング</td><td>30万</td><td>80万</td><td>180万</td></tr>
+                  <tr><td>ソーシング</td><td>40万</td><td>120万</td><td>250万</td></tr>
+                  <tr><td>ディール設計</td><td>50万</td><td>150万</td><td>300万</td></tr>
+                  <tr><td>チェック</td><td>30万</td><td>100万</td><td>200万</td></tr>
+                  <tr><td>ジャッジメント</td><td>20万</td><td>70万</td><td>150万</td></tr>
+                  <tr><td>マネジメント（PMI）</td><td>30万</td><td>100万</td><td>300〜500万</td></tr>
+                  <tr><td>バリューアップ</td><td>30万</td><td>120万</td><td>400〜800万</td></tr>
+                  <tr><td>コモン（月額）</td><td>10万</td><td>18万</td><td>30万</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="muted muted--dark mt16">
+              「高いか安いか」ではなく、<strong>必要な実務を過不足なく揃える</strong>ための価格設計です。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 10 -->
+    <section class="section" id="s10">
+      <div class="container closing">
+        <div class="closing__copy">
+          <h2>M&Aは、経営の“設計行為”です。</h2>
+          <p class="lead">
+            成立で終わらせず、<strong>M&A後の経営を成功</strong>させる。
+          </p>
+          <div class="closing__brand">ARCHITECT M&A</div>
+
+          <div class="closing__actions">
+            <a class="btn btn--primary" href="#contact">意思決定の整理から始める</a>
+            <a class="btn btn--ghost" href="#s8">比較を見る</a>
+          </div>
+        </div>
+
+        <div class="closing__note card">
+          <h3 class="card__title">注意点・例外</h3>
+
+          <button class="accordion" type="button" aria-expanded="false" aria-controls="legalNote">
+            クリックして開く（法規制・商標・実務注意）
+          </button>
+          <div class="accordion__panel" id="legalNote" hidden>
+            <ul class="bullets">
+              <li>本資料のコピーは、広告・LP利用時には景品表示法／金融商品取引法／業法表現規制への調整が必要です。</li>
+              <li>「成果保証」「断定的優位表現」は使用不可となる可能性があります。</li>
+              <li>商標登録の可否（ARCHITECT / ARCHITECT M&A）は必ず事前調査が必要です。</li>
+              <li>契約スキーム・報酬表記（税込／税別／支払条件）は実務設計が必要です。</li>
+            </ul>
+            <p class="muted">※上記は一般論であり、最終的には専門家に確認が必要です。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--dark" id="contact">
+      <div class="container contact">
+        <div class="contact__left">
+          <h2>意思決定の整理から始めませんか。</h2>
+          <p class="muted muted--dark">
+            「目的・条件・相手・リスク・PMI」まで、経営者側に寄せて整理します。<br />
+            強引な営業は行いません。
+          </p>
+          <div class="contact__chips">
+            <span class="chip chip--dark">オンライン対応</span>
+            <span class="chip chip--dark">秘密保持前提</span>
+            <span class="chip chip--dark">成功報酬なし</span>
+          </div>
+        </div>
+
+        <!-- GitHub Pages is static: demo form -->
+        <div class="contact__right card card--dark">
+          <h3 class="card__title">お問い合わせ（ダミー）</h3>
+          <p class="muted muted--dark">
+            GitHub Pagesはサーバー送信ができないため、実運用はGoogleフォーム等に接続してください。
+          </p>
+
+          <form class="form" onsubmit="return false;">
+            <label>
+              <span>会社名</span>
+              <input type="text" placeholder="例）株式会社〇〇" />
+            </label>
+            <label>
+              <span>お名前</span>
+              <input type="text" placeholder="例）山田 太郎" />
+            </label>
+            <label>
+              <span>メール</span>
+              <input type="email" placeholder="example@company.co.jp" />
+            </label>
+            <label>
+              <span>相談内容（概要）</span>
+              <textarea rows="4" placeholder="例）1億円以下の小規模案件。仲介はいるが、判断材料とPMOをお願いしたい。"></textarea>
+            </label>
+            <button class="btn btn--primary btn--full" type="submit">送信（ダミー）</button>
+          </form>
+          <div class="small muted muted--dark">
+            ※フォーム実装（Googleフォーム/Formspree等）も必要なら、接続手順とコードを出します。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>© ARCHITECT M&A</div>
+        <a class="textLink" href="#top">ページ上部へ ↑</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
